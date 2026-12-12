@@ -1,12 +1,12 @@
 name = "SAC MOD (L3 test)"
 author = "SAC"
-version = "0.5.6"
+version = "0.5.7"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3c9b1f51238f5171ac1bbca75b17730a9ad7b0b9ca9796ddccd30b2f8586c351"
+hash = "c94f59de0746f1f224806fa83ad96ae6f69cb662f1056338717e754012615365"
 
 [versions]
 fabric = "0.20.1"
