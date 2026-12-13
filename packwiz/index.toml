@@ -1,8 +1,8 @@
 hash-format = "sha256"
 
 [[files]]
-file = "files/sac-client-0.6.1.jar"
-hash = "56e64cc28abdd476bba91aea1c2cfe771f545e1b91535a1fc91547714a7bb2a5"
+file = "files/sac-client-0.6.2.jar"
+hash = "c0388adf670c8c0c6b6a2bb5a2fabf70606d1dad22fce6e3c5b19533d586761d"
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
@@ -11,5 +11,5 @@ metafile = true
 
 [[files]]
 file = "mods/sac-client.pw.toml"
-hash = "7dfb6495ac8b7c20363cbe2d3a77cf4fe10dc27fe5c26bbae0636a9aa2c6406d"
+hash = "c522e5c8f1b7e3397a4cd34415b6055dc441f043132e835070044dea533c6993"
 metafile = true
