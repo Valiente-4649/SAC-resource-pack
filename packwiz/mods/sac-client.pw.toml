@@ -1,8 +1,8 @@
-name = "SAC MOD Client 0.7.0"
-filename = "sac-client-0.7.0.jar"
+name = "SAC MOD Client 0.7.1"
+filename = "sac-client-0.7.1.jar"
 side = "client"
 
 [download]
-url = "https://valiente-4649.github.io/SAC-resource-pack/packwiz/files/sac-client-0.7.0.jar"
+url = "https://valiente-4649.github.io/SAC-resource-pack/packwiz/files/sac-client-0.7.1.jar"
 hash-format = "sha256"
-hash = "8d9da7490ae3cacf7361e348969881b9138ab3383ae4e03bb1dfa017fd706cdd"
+hash = "1df56572ed3d38b5646b5a0d4f9873162946eaab057ae246939f75e7a1aa7fc8"
