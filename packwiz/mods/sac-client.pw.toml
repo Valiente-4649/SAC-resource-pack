@@ -5,4 +5,4 @@ side = "client"
 [download]
 url = "https://valiente-4649.github.io/SAC-resource-pack/packwiz/files/sac-client-0.8.4.jar"
 hash-format = "sha256"
-hash = "2c66a6fce3c49b022632de9390bc0ec5023f73d62ccb174542da3c284cc0421e"
+hash = "474be139b3fe450c98ae46fba297efcebcd8449adf38d7751303765965a7e522"
